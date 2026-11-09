@@ -13,13 +13,13 @@
   <Folder Name="/XML/About/">
     <File Path="../About/about.xml" />
   </Folder>
-  <Folder Name="/XML/1.6/Defs/JobDefs/">
-    <File Path="../1.6/Defs/JobDefs/RQ_Jobs.xml" />
-  </Folder>
-  <Folder Name="/XML/1.6/Defs/QuestDefs/">
-    <File Path="../1.6/Defs/QuestDefs/QuestGiverDefs.xml" />
-  </Folder>
   <Folder Name="/XML/Languages/English/Keyed/">
     <File Path="../Languages/English/Keyed/RQ_Keys.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/QuestDefs/">
+    <File Path="../1.7/Defs/QuestDefs/QuestGiverDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/JobDefs/">
+    <File Path="../1.7/Defs/JobDefs/RQ_Jobs.xml" />
   </Folder>
 </Solution>

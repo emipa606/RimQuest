@@ -13,7 +13,7 @@ public static class IncidentWorker_VisitorGroup_GiveItems
     public static void Prefix(ref IEnumerable<Pawn> visitors)
     {
         var enumerable = visitors as Pawn[] ?? visitors.ToArray();
-        if (visitors == null || !enumerable.Any())
+        if (!enumerable.Any())
         {
             return;
         }

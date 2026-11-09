@@ -23,6 +23,6 @@ public class IncidentGenOption
     public void LoadDataFromXmlCustom(XmlNode xmlRoot)
     {
         DirectXmlCrossRefLoader.RegisterObjectWantsCrossRef(this, "def", xmlRoot.Name);
-        selectionWeight = (float)ParseHelper.FromString(xmlRoot.FirstChild.Value, typeof(float));
+        selectionWeight = (float)ParseHelper.FromString(xmlRoot.FirstChild?.Value, typeof(float));
     }
 }
